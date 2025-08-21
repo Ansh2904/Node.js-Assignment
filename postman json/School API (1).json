@@ -1,0 +1,46 @@
+{
+  "v": 9,
+  "name": "School API",
+  "folders": [],
+  "requests": [
+    {
+      "v": "15",
+      "name": "Post School",
+      "method": "GET",
+      "endpoint": "http://localhost:5000/api/schools/listSchools",
+      "params": [
+        {
+          "key": "latitude",
+          "value": "28.88",
+          "active": true,
+          "description": ""
+        },
+        {
+          "key": "longitude",
+          "value": "77.56",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"latitude\" : \"28.88\",\n  \"longitude\" : \"77.56\"\n}"
+      },
+      "requestVariables": [],
+      "responses": {}
+    }
+  ],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "headers": [],
+  "_ref_id": "coll_melk8m10_6a6138e4-faf8-4dc8-94a9-2c1bc4197117"
+}
